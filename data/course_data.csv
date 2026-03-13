@@ -1,0 +1,6 @@
+module,avg_score,completion_rate,engagement,prerequisite
+Intro to AI,85,95,90,None
+Linear Algebra,55,60,50,None
+Neural Networks,70,75,65,Linear Algebra
+Deep Learning,45,50,40,Neural Networks
+Model Optimization,65,70,60,Deep Learning
